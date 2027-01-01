@@ -1,0 +1,28 @@
+{
+  "title": "Sunrise Bakery app: before and after",
+  "date": "Made-up example",
+  "intro": "Each page shows how it looks now, the plan, and a space for the finished page. Every change sits beside the line from the notes that asked for it.",
+  "main_color": "#3c448f",
+  "accent_color": "#d9822b",
+  "pages": [
+    {
+      "key": "shop",
+      "title": "1. Shop page",
+      "line": "Customers can see the cakes, but cannot call the bakery from here.",
+      "caption": "App 2.1, signed out",
+      "changes": [
+        {"note": "n_call", "before": "No call button.", "change": "Call and Chat at the top.", "built": true},
+        {"note": "n_hours", "before": "No opening hours.", "change": "\"Open now\" and the hours under the name.", "built": false}
+      ]
+    },
+    {
+      "key": "search",
+      "title": "2. Search",
+      "line": "Searching a cake we do not have gives a blank page.",
+      "caption": "App 2.1, signed out",
+      "changes": [
+        {"note": "n_blank", "before": "\"Nothing found\".", "change": "Say what was not found, then show the closest cakes.", "built": false}
+      ]
+    }
+  ]
+}
